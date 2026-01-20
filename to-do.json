@@ -137,12 +137,12 @@
         "analysis",
         "eda"
       ],
-      "updated_at": "2026-01-20T11:01:21Z",
+      "updated_at": "2026-01-20T11:02:04Z",
       "files": [
-        "scripts/eda_2017_2019.py",
         "data/metadata/eda_2017_2019.md",
         "data/metadata/eda_2017_2019_distributions.csv",
         "data/metadata/eda_2017_2019_severe_share.csv",
+        "scripts/eda_2017_2019.py",
         "to-do.json"
       ]
     },
@@ -150,8 +150,8 @@
       "id": "T007",
       "title": "Produce 4-6 charts summarizing key severity patterns",
       "priority": 2,
-      "status": "todo",
-      "details": "Create charts for time patterns and condition-based severity differences.",
+      "status": "done",
+      "details": "Created 5 severity-share charts (hour, day, lighting, weather, age band) in outputs/figures via scripts/make_charts_2017_2019.py.",
       "steps": [
         "Select chart types that emphasize comparisons",
         "Generate figures with clear labels and notes",
@@ -160,6 +160,16 @@
       "tags": [
         "analysis",
         "viz"
+      ],
+      "updated_at": "2026-01-20T11:05:14Z",
+      "files": [
+        "outputs/figures/severity_share_by_hour.png",
+        "outputs/figures/severity_share_by_day.png",
+        "outputs/figures/severity_share_by_lighting.png",
+        "outputs/figures/severity_share_by_weather.png",
+        "outputs/figures/severity_share_by_age_band.png",
+        "scripts/make_charts_2017_2019.py",
+        "to-do.json"
       ]
     },
     {

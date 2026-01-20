@@ -222,8 +222,8 @@
       "id": "T010",
       "title": "Write a short report on top risk factors and time patterns",
       "priority": 3,
-      "status": "todo",
-      "details": "Summarize findings, key charts, and model insights with clear caveats.",
+      "status": "done",
+      "details": "Wrote a short report summarizing time patterns, risk factors, chart references, model metrics, and caveats in data/metadata/risk_factors_report.md.",
       "steps": [
         "Draft narrative of main findings",
         "Include chart references and metrics",
@@ -231,6 +231,11 @@
       ],
       "tags": [
         "reporting"
+      ],
+      "updated_at": "2026-01-20T11:18:31Z",
+      "files": [
+        "data/metadata/risk_factors_report.md",
+        "to-do.json"
       ]
     },
     {

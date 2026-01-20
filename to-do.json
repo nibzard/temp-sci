@@ -47,7 +47,7 @@
         "data",
         "mapping"
       ],
-      "updated_at": "2026-01-20T10:44:27Z",
+      "updated_at": "2026-01-20T10:45:03Z",
       "files": [
         "data/metadata/guidance_mappings.json",
         "data/metadata/guidance_notes.md",
@@ -58,8 +58,8 @@
       "id": "T003",
       "title": "Create ingestion and cleaning pipeline for 2017-2019 data",
       "priority": 1,
-      "status": "todo",
-      "details": "Parse date/time, normalize column names, add year, and produce a merged clean dataset.",
+      "status": "done",
+      "details": "Built scripts/clean_2017_2019.py to normalize columns, parse date/time, add year/hour/minute, and write data/processed/accidents_2017_2019_clean.csv (rows: 2017=2202, 2018=2045, 2019=2045).",
       "steps": [
         "Read each year and standardize column names",
         "Parse date and time into usable fields",
@@ -68,6 +68,12 @@
       "tags": [
         "data",
         "cleaning"
+      ],
+      "updated_at": "2026-01-20T10:47:43Z",
+      "files": [
+        "scripts/clean_2017_2019.py",
+        "data/processed/accidents_2017_2019_clean.csv",
+        "to-do.json"
       ]
     },
     {

@@ -91,7 +91,7 @@
         "data",
         "qa"
       ],
-      "updated_at": "2026-01-20T10:50:57Z",
+      "updated_at": "2026-01-20T10:51:34Z",
       "files": [
         "data/metadata/qa_2017_2019.md",
         "data/processed/accidents_2017_2019_clean.csv",
@@ -103,8 +103,8 @@
       "id": "T005",
       "title": "Choose analysis unit and build accident-level aggregates if needed",
       "priority": 2,
-      "status": "todo",
-      "details": "Decide between casualty-level vs accident-level analysis and create aggregates by Reference Number when required.",
+      "status": "done",
+      "details": "Chose casualty-level data as the primary analysis unit; added accident-level aggregates (4,707 accidents; Fatal 55, Serious 878, Slight 3,774) via scripts/aggregate_accident_level.py and documented the logic.",
       "steps": [
         "Evaluate pros/cons of casualty vs accident unit",
         "Implement aggregation by Reference Number if needed",
@@ -113,6 +113,13 @@
       "tags": [
         "analysis",
         "modeling"
+      ],
+      "updated_at": "2026-01-20T10:54:24Z",
+      "files": [
+        "data/metadata/analysis_unit.md",
+        "data/processed/accidents_2017_2019_accident_level.csv",
+        "scripts/aggregate_accident_level.py",
+        "to-do.json"
       ]
     },
     {

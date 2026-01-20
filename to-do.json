@@ -161,13 +161,13 @@
         "analysis",
         "viz"
       ],
-      "updated_at": "2026-01-20T11:05:14Z",
+      "updated_at": "2026-01-20T11:05:45Z",
       "files": [
-        "outputs/figures/severity_share_by_hour.png",
+        "outputs/figures/severity_share_by_age_band.png",
         "outputs/figures/severity_share_by_day.png",
+        "outputs/figures/severity_share_by_hour.png",
         "outputs/figures/severity_share_by_lighting.png",
         "outputs/figures/severity_share_by_weather.png",
-        "outputs/figures/severity_share_by_age_band.png",
         "scripts/make_charts_2017_2019.py",
         "to-do.json"
       ]
@@ -186,13 +186,13 @@
       "tags": [
         "modeling"
       ],
-      "updated_at": "2026-01-20T11:10:29Z",
+      "updated_at": "2026-01-20T11:13:42Z",
       "files": [
-        "scripts/prepare_model_dataset.py",
-        "data/processed/modeling_dataset.csv",
-        "data/processed/modeling_train.csv",
-        "data/processed/modeling_test.csv",
         "data/metadata/modeling_dataset.md",
+        "data/processed/modeling_dataset.csv",
+        "data/processed/modeling_test.csv",
+        "data/processed/modeling_train.csv",
+        "scripts/prepare_model_dataset.py",
         "to-do.json"
       ]
     },
@@ -211,10 +211,10 @@
         "modeling",
         "evaluation"
       ],
-      "updated_at": "2026-01-20T11:15:33Z",
+      "updated_at": "2026-01-20T11:17:17Z",
       "files": [
-        "scripts/train_model.py",
         "data/metadata/model_performance.md",
+        "scripts/train_model.py",
         "to-do.json"
       ]
     },
@@ -232,7 +232,7 @@
       "tags": [
         "reporting"
       ],
-      "updated_at": "2026-01-20T11:18:31Z",
+      "updated_at": "2026-01-20T11:22:24Z",
       "files": [
         "data/metadata/risk_factors_report.md",
         "to-do.json"
@@ -240,26 +240,10 @@
     },
     {
       "id": "T011",
-      "title": "Optional: add 2009-2015 data for hotspot mapping",
-      "priority": 4,
-      "status": "todo",
-      "details": "Use years with Easting/Northing to generate a hotspot map if location analysis is desired.",
-      "steps": [
-        "Download 2009-2015 datasets",
-        "Standardize coordinates and projections",
-        "Generate and export hotspot map"
-      ],
-      "tags": [
-        "analysis",
-        "geo"
-      ]
-    },
-    {
-      "id": "T012",
       "title": "Package outputs and ensure reproducibility",
       "priority": 4,
-      "status": "todo",
-      "details": "Organize cleaned data, figures, and scripts/notebooks for repeatable runs.",
+      "status": "done",
+      "details": "Added README-based run instructions, documented outputs layout, and captured Python dependencies for reproducible runs.",
       "steps": [
         "Define outputs folder structure",
         "Save cleaned dataset and figures",
@@ -267,6 +251,13 @@
       ],
       "tags": [
         "delivery"
+      ],
+      "updated_at": "2026-01-20T11:24:37Z",
+      "files": [
+        "README.md",
+        "requirements.txt",
+        "outputs/README.md",
+        "to-do.json"
       ]
     }
   ]

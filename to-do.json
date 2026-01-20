@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "Road Traffic Accidents (Leeds)",
+    "root": "."
+  },
+  "source_files": [
+    "PROJECT.md"
+  ],
+  "tasks": [
+    {
+      "id": "T001",
+      "title": "Download 2017-2019 CSVs and guidance codebook into a raw data folder",
+      "priority": 1,
+      "status": "done",
+      "details": "Downloaded 2017-2019 CSVs and guidance into data/raw. Row counts: 2017=2202, 2018=2045, 2019=2045; guidance=80 (latin-1).",
+      "steps": [
+        "Locate the 2017-2019 dataset download URLs",
+        "Download files into a consistent data/raw structure",
+        "Verify files load and row counts look reasonable"
+      ],
+      "tags": [
+        "data",
+        "ingest"
+      ],
+      "updated_at": "2026-01-20T10:39:32Z",
+      "files": [
+        "data/raw/traffic_accidents_2017_leeds.csv",
+        "data/raw/traffic_accidents_2018_leeds.csv",
+        "data/raw/traffic_accidents_2019_leeds.csv",
+        "data/raw/accidentsguidance.csv"
+      ]
+    },
+    {
+      "id": "T002",
+      "title": "Review schema and build coded-value mappings from the guidance CSV",
+      "priority": 1,
+      "status": "todo",
+      "details": "Map coded values to labels for road class, surface, lighting, weather, casualty severity, etc.",
+      "steps": [
+        "Load the guidance CSV",
+        "Extract code-to-label mappings for relevant fields",
+        "Document any fields with inconsistent coding across years"
+      ],
+      "tags": [
+        "data",
+        "mapping"
+      ]
+    },
+    {
+      "id": "T003",
+      "title": "Create ingestion and cleaning pipeline for 2017-2019 data",
+      "priority": 1,
+      "status": "todo",
+      "details": "Parse date/time, normalize column names, add year, and produce a merged clean dataset.",
+      "steps": [
+        "Read each year and standardize column names",
+        "Parse date and time into usable fields",
+        "Concatenate yearly data into a single cleaned dataset"
+      ],
+      "tags": [
+        "data",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "T004",
+      "title": "Validate data quality and decide handling for missing/invalid values",
+      "priority": 2,
+      "status": "todo",
+      "details": "Quantify missingness, check duplicates by Reference Number, and handle invalid times or ages.",
+      "steps": [
+        "Compute missingness and outlier summaries",
+        "Identify duplicate or inconsistent records",
+        "Document and apply cleaning rules"
+      ],
+      "tags": [
+        "data",
+        "qa"
+      ]
+    },
+    {
+      "id": "T005",
+      "title": "Choose analysis unit and build accident-level aggregates if needed",
+      "priority": 2,
+      "status": "todo",
+      "details": "Decide between casualty-level vs accident-level analysis and create aggregates by Reference Number when required.",
+      "steps": [
+        "Evaluate pros/cons of casualty vs accident unit",
+        "Implement aggregation by Reference Number if needed",
+        "Align severity definitions across units"
+      ],
+      "tags": [
+        "analysis",
+        "modeling"
+      ]
+    },
+    {
+      "id": "T006",
+      "title": "Run exploratory analysis across time, conditions, and demographics",
+      "priority": 2,
+      "status": "todo",
+      "details": "Compute severity distributions by hour/day/month, lighting, weather, road surface, age/sex, and vehicle mix.",
+      "steps": [
+        "Build summary tables for each key dimension",
+        "Identify top conditions associated with severe outcomes",
+        "Capture findings to guide charting and modeling"
+      ],
+      "tags": [
+        "analysis",
+        "eda"
+      ]
+    },
+    {
+      "id": "T007",
+      "title": "Produce 4-6 charts summarizing key severity patterns",
+      "priority": 2,
+      "status": "todo",
+      "details": "Create charts for time patterns and condition-based severity differences.",
+      "steps": [
+        "Select chart types that emphasize comparisons",
+        "Generate figures with clear labels and notes",
+        "Export figures to an outputs/figures folder"
+      ],
+      "tags": [
+        "analysis",
+        "viz"
+      ]
+    },
+    {
+      "id": "T008",
+      "title": "Prepare modeling dataset with binary severity target",
+      "priority": 3,
+      "status": "todo",
+      "details": "Encode categorical features and split data for model evaluation.",
+      "steps": [
+        "Define severe vs slight target",
+        "Encode categorical variables",
+        "Create train/test split with class balance handling"
+      ],
+      "tags": [
+        "modeling"
+      ]
+    },
+    {
+      "id": "T009",
+      "title": "Train and evaluate a simple predictive model",
+      "priority": 3,
+      "status": "todo",
+      "details": "Fit logistic regression or decision tree and report F1 and ROC-AUC.",
+      "steps": [
+        "Train baseline and chosen model",
+        "Evaluate with F1 and ROC-AUC",
+        "Compare results and note limitations"
+      ],
+      "tags": [
+        "modeling",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "T010",
+      "title": "Write a short report on top risk factors and time patterns",
+      "priority": 3,
+      "status": "todo",
+      "details": "Summarize findings, key charts, and model insights with clear caveats.",
+      "steps": [
+        "Draft narrative of main findings",
+        "Include chart references and metrics",
+        "Document assumptions and risks"
+      ],
+      "tags": [
+        "reporting"
+      ]
+    },
+    {
+      "id": "T011",
+      "title": "Optional: add 2009-2015 data for hotspot mapping",
+      "priority": 4,
+      "status": "todo",
+      "details": "Use years with Easting/Northing to generate a hotspot map if location analysis is desired.",
+      "steps": [
+        "Download 2009-2015 datasets",
+        "Standardize coordinates and projections",
+        "Generate and export hotspot map"
+      ],
+      "tags": [
+        "analysis",
+        "geo"
+      ]
+    },
+    {
+      "id": "T012",
+      "title": "Package outputs and ensure reproducibility",
+      "priority": 4,
+      "status": "todo",
+      "details": "Organize cleaned data, figures, and scripts/notebooks for repeatable runs.",
+      "steps": [
+        "Define outputs folder structure",
+        "Save cleaned dataset and figures",
+        "Capture dependencies and run instructions"
+      ],
+      "tags": [
+        "delivery"
+      ]
+    }
+  ]
+}

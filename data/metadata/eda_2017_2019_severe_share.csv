@@ -1,0 +1,91 @@
+category,total,severe_count,severe_share,dimension
+0,92,16,0.1739,hour
+1,53,13,0.2453,hour
+2,46,18,0.3913,hour
+3,38,16,0.4211,hour
+4,52,12,0.2308,hour
+5,50,13,0.26,hour
+6,110,27,0.2455,hour
+7,261,39,0.1494,hour
+8,386,53,0.1373,hour
+9,296,44,0.1486,hour
+10,269,31,0.1152,hour
+11,298,43,0.1443,hour
+12,295,48,0.1627,hour
+13,378,61,0.1614,hour
+14,367,59,0.1608,hour
+15,488,75,0.1537,hour
+16,555,84,0.1514,hour
+17,520,95,0.1827,hour
+18,510,71,0.1392,hour
+19,337,60,0.178,hour
+20,261,48,0.1839,hour
+21,182,37,0.2033,hour
+22,129,29,0.2248,hour
+23,128,28,0.2188,hour
+Monday,848,121,0.1427,day_of_week
+Tuesday,820,111,0.1354,day_of_week
+Wednesday,926,152,0.1641,day_of_week
+Thursday,963,164,0.1703,day_of_week
+Friday,997,174,0.1745,day_of_week
+Saturday,866,162,0.1871,day_of_week
+Sunday,681,136,0.1997,day_of_week
+January,555,83,0.1495,month
+February,450,85,0.1889,month
+March,501,78,0.1557,month
+April,494,67,0.1356,month
+May,486,78,0.1605,month
+June,507,105,0.2071,month
+July,499,67,0.1343,month
+August,485,89,0.1835,month
+September,495,86,0.1737,month
+October,541,83,0.1534,month
+November,602,106,0.1761,month
+December,486,93,0.1914,month
+Daylight: street lights present,4010,625,0.1559,lighting
+Darkness: street lights present and lit,1428,289,0.2024,lighting
+Darkness: street lights present but unlit,28,5,0.1786,lighting
+Darkness: no street lighting,133,33,0.2481,lighting
+Darkness: street lighting unknown,502,68,0.1355,lighting
+Fine without high winds,5342,877,0.1642,weather
+Raining without high winds,564,107,0.1897,weather
+Snowing without high winds,25,4,0.16,weather
+Fine with high winds,53,7,0.1321,weather
+Raining with high winds,64,12,0.1875,weather
+Snowing with high winds,7,0,0.0,weather
+Fog or mist - if hazard,8,1,0.125,weather
+Other,38,12,0.3158,weather
+Dry,4541,734,0.1616,road_surface
+Wet / Damp,1451,268,0.1847,road_surface
+Snow,31,3,0.0968,road_surface
+Frost / Ice,70,13,0.1857,road_surface
+Flood (surface water over 3cm deep),7,2,0.2857,road_surface
+Unknown / not stated,1,0,0.0,road_surface
+0-15,654,104,0.159,age_band
+16-24,1215,231,0.1901,age_band
+25-34,1346,179,0.133,age_band
+35-44,991,156,0.1574,age_band
+45-54,866,131,0.1513,age_band
+55-64,514,87,0.1693,age_band
+65-74,269,52,0.1933,age_band
+75+,246,80,0.3252,age_band
+Male,3573,721,0.2018,sex
+Female,2528,299,0.1183,sex
+Pedal cycle,871,198,0.2273,vehicle_type
+M/cycle 50cc and under,58,12,0.2069,vehicle_type
+Motorcycle over 50cc and up to 125cc,241,108,0.4481,vehicle_type
+Motorcycle over 125cc and up to 500cc,79,38,0.481,vehicle_type
+Motorcycle over 500cc,138,64,0.4638,vehicle_type
+Taxi/Private hire car,352,36,0.1023,vehicle_type
+Car,8757,1136,0.1297,vehicle_type
+Minibus (8 - 16 passenger seats),26,2,0.0769,vehicle_type
+Bus or coach (17 or more passenger seats),395,57,0.1443,vehicle_type
+Ridden horse,6,2,0.3333,vehicle_type
+Agricultural vehicle (includes diggers etc.),7,1,0.1429,vehicle_type
+Goods vehicle 3.5 tonnes mgw and under,573,97,0.1693,vehicle_type
+Goods vehicle over 3.5 tonnes and under 7.5 tonnes mgw,78,13,0.1667,vehicle_type
+Goods vehicle 7.5 tonnes mgw and over,208,33,0.1587,vehicle_type
+Mobility Scooter,7,1,0.1429,vehicle_type
+Other Vehicle,33,6,0.1818,vehicle_type
+Motorcycle - Unknown CC,11,7,0.6364,vehicle_type
+Goods vehicle - unknown weight,9,1,0.1111,vehicle_type

@@ -114,7 +114,7 @@
         "analysis",
         "modeling"
       ],
-      "updated_at": "2026-01-20T10:54:24Z",
+      "updated_at": "2026-01-20T10:55:57Z",
       "files": [
         "data/metadata/analysis_unit.md",
         "data/processed/accidents_2017_2019_accident_level.csv",
@@ -126,8 +126,8 @@
       "id": "T006",
       "title": "Run exploratory analysis across time, conditions, and demographics",
       "priority": 2,
-      "status": "todo",
-      "details": "Compute severity distributions by hour/day/month, lighting, weather, road surface, age/sex, and vehicle mix.",
+      "status": "done",
+      "details": "Generated EDA distributions and severe-share tables for hour/day/month, lighting, weather, road surface, age band, sex, and vehicle types; wrote summary in data/metadata/eda_2017_2019.md and outputs in data/metadata/eda_2017_2019_distributions.csv and data/metadata/eda_2017_2019_severe_share.csv via scripts/eda_2017_2019.py.",
       "steps": [
         "Build summary tables for each key dimension",
         "Identify top conditions associated with severe outcomes",
@@ -136,6 +136,14 @@
       "tags": [
         "analysis",
         "eda"
+      ],
+      "updated_at": "2026-01-20T11:01:21Z",
+      "files": [
+        "scripts/eda_2017_2019.py",
+        "data/metadata/eda_2017_2019.md",
+        "data/metadata/eda_2017_2019_distributions.csv",
+        "data/metadata/eda_2017_2019_severe_share.csv",
+        "to-do.json"
       ]
     },
     {

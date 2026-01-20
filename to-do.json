@@ -69,10 +69,10 @@
         "data",
         "cleaning"
       ],
-      "updated_at": "2026-01-20T10:47:43Z",
+      "updated_at": "2026-01-20T10:48:13Z",
       "files": [
-        "scripts/clean_2017_2019.py",
         "data/processed/accidents_2017_2019_clean.csv",
+        "scripts/clean_2017_2019.py",
         "to-do.json"
       ]
     },
@@ -80,8 +80,8 @@
       "id": "T004",
       "title": "Validate data quality and decide handling for missing/invalid values",
       "priority": 2,
-      "status": "todo",
-      "details": "Quantify missingness, check duplicates by Reference Number, and handle invalid times or ages.",
+      "status": "done",
+      "details": "Dropped 191 blank rows missing reference_number (max non-null fields=1), leaving 6,101 rows. Key fields have 0% missingness post-cleaning; age range 1-96. Duplicate reference_number rows: 2,324 (expected for casualty-level data). Added QA report and updated cleaning script to drop blank rows and write the summary.",
       "steps": [
         "Compute missingness and outlier summaries",
         "Identify duplicate or inconsistent records",
@@ -90,6 +90,13 @@
       "tags": [
         "data",
         "qa"
+      ],
+      "updated_at": "2026-01-20T10:50:57Z",
+      "files": [
+        "data/metadata/qa_2017_2019.md",
+        "data/processed/accidents_2017_2019_clean.csv",
+        "scripts/clean_2017_2019.py",
+        "to-do.json"
       ]
     },
     {

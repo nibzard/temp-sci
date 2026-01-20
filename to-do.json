@@ -23,20 +23,21 @@
         "data",
         "ingest"
       ],
-      "updated_at": "2026-01-20T10:39:32Z",
+      "updated_at": "2026-01-20T10:40:28Z",
       "files": [
+        "data/raw/accidentsguidance.csv",
         "data/raw/traffic_accidents_2017_leeds.csv",
         "data/raw/traffic_accidents_2018_leeds.csv",
         "data/raw/traffic_accidents_2019_leeds.csv",
-        "data/raw/accidentsguidance.csv"
+        "to-do.json"
       ]
     },
     {
       "id": "T002",
       "title": "Review schema and build coded-value mappings from the guidance CSV",
       "priority": 1,
-      "status": "todo",
-      "details": "Map coded values to labels for road class, surface, lighting, weather, casualty severity, etc.",
+      "status": "done",
+      "details": "Mapped guidance codes into data/metadata/guidance_mappings.json with notes in data/metadata/guidance_notes.md; code 0 appears for road surface and vehicle slots; Age of Casualty is numeric.",
       "steps": [
         "Load the guidance CSV",
         "Extract code-to-label mappings for relevant fields",
@@ -45,6 +46,12 @@
       "tags": [
         "data",
         "mapping"
+      ],
+      "updated_at": "2026-01-20T10:44:27Z",
+      "files": [
+        "data/metadata/guidance_mappings.json",
+        "data/metadata/guidance_notes.md",
+        "to-do.json"
       ]
     },
     {

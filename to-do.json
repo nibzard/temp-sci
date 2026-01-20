@@ -176,8 +176,8 @@
       "id": "T008",
       "title": "Prepare modeling dataset with binary severity target",
       "priority": 3,
-      "status": "todo",
-      "details": "Encode categorical features and split data for model evaluation.",
+      "status": "done",
+      "details": "Created scripts/prepare_model_dataset.py to build a binary severity target, one-hot encode categorical fields, derive day/month features, generate vehicle-type counts, and write stratified train/test splits with a summary.",
       "steps": [
         "Define severe vs slight target",
         "Encode categorical variables",
@@ -185,6 +185,15 @@
       ],
       "tags": [
         "modeling"
+      ],
+      "updated_at": "2026-01-20T11:10:29Z",
+      "files": [
+        "scripts/prepare_model_dataset.py",
+        "data/processed/modeling_dataset.csv",
+        "data/processed/modeling_train.csv",
+        "data/processed/modeling_test.csv",
+        "data/metadata/modeling_dataset.md",
+        "to-do.json"
       ]
     },
     {
